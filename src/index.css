@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.container {
+  @apply max-w-[1200px] mx-auto px-[10px];
+}
+.navbar-text{
+  font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 140%;
+letter-spacing: -4%;
+
+}
+.navbar-title {
+font-family: Dela Gothic One;
+font-weight: 400;
+font-style: Regular;
+font-size: 20.86px;
+line-height: 100%;
+letter-spacing: -2%;
+}
