@@ -8,12 +8,8 @@ export default function MainLayouts() {
   const [products, setProducts] = useState<FetchProduct[]>([]);
 
   const [likeData, setLikeData] = useState<string[]>(() => {
-    return JSON.parse(localStorage.getItem("likeData") || "[]");
+    return JSON.parse(localStorage.getItem("likedData") || "[]");
   });
-
-  useEffect(() => {
-    localStorage.setItem("likeData", JSON.stringify(likeData));
-  }, [likeData]);
 
   const [searchText, setSearchText] = useState("");
 
@@ -28,6 +24,9 @@ export default function MainLayouts() {
       navigate(`/search/${searchText}`);
     }
   }, [searchText]);
+  useEffect(() => {
+    localStorage.setItem("likeData", JSON.stringify(likeData));
+  }, [likeData]);
 
   return (
     <MainLayout.Provider

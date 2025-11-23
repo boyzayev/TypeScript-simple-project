@@ -11,6 +11,8 @@ import ProductsDetails from "./pages/Products/ProductsDetails";
 import Products from "./pages/Products/Products";
 import { useEffect } from "react";
 import Like from "./pages/Like";
+import Login from "./pages/LoginAndRegister/Login";
+import Register from "./pages/LoginAndRegister/Register";
 
 export default function App() {
   function ScrollToTopApp() {
@@ -26,6 +28,8 @@ export default function App() {
       <ScrollToTopApp />
       <Routes>
         <Route path="/" element={<AppLayuts />}>
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
           <Route path="/" element={<MainLayouts />}>
             <Route index element={<Main />} />
             <Route path="/about" element={<About />} />
