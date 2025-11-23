@@ -73,7 +73,7 @@ export default function ProductsDetailsComponents({
         )}
 
         {/* Add to Cart Button */}
-        <Button productId={filteredProduct.id}/>
+        <Button productId={filteredProduct.id} />
       </div>
     </div>
   );

@@ -3,6 +3,7 @@ import MainButton from "./ui/MainButton";
 import { useContext, useState } from "react";
 import { MainLayout } from "../layouts/MainLayouts";
 
+
 import { FaArrowRightLong } from "react-icons/fa6";
 
 interface Search {
@@ -18,8 +19,8 @@ export default function Navbar({ text = "Search" }: Search) {
   const registerUser = JSON.parse(
     localStorage.getItem("registeredUser") || "[]"
   );
-  const [isLogged, setIsLogged] = useState(
-    JSON.parse(localStorage.getItem("isLogged") || "[]")
+  const [isLogged, setIsLogged] = useState<boolean>(
+    JSON.parse(localStorage.getItem("isLogged") || "false")
   );
 
   const handleClickLogin = () => {
